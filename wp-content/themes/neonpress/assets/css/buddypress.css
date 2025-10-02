@@ -1,0 +1,44 @@
+/* BuddyPress/BuddyBoss basic compatibility styles */
+
+.bp-navs,
+.buddypress .bp-navs {
+  display: flex;
+  gap: 10px;
+  border-bottom: 1px solid rgba(124, 58, 237, 0.25);
+  margin-bottom: 16px;
+}
+
+.bp-navs a,
+.buddypress .bp-navs a {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: #e5e7eb;
+}
+
+.bp-navs .selected a,
+.buddypress .bp-navs .selected a,
+.bp-navs a:hover {
+  background: rgba(124, 58, 237, 0.18);
+}
+
+.buddypress .activity-list .activity-item,
+.buddypress .item-list .group-item,
+.buddypress .members-list .member-item {
+  background: rgba(11, 14, 30, 0.6);
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.buddypress .standard-form input[type="text"],
+.buddypress .standard-form input[type="password"],
+.buddypress .standard-form textarea,
+.buddypress .standard-form select {
+  background: #0b0e1e;
+  border: 1px solid rgba(124, 58, 237, 0.35);
+  color: #fff;
+  border-radius: 10px;
+}
+

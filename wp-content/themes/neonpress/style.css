@@ -1,0 +1,43 @@
+/*
+Theme Name: NeonPress
+Theme URI: https://example.com/neonpress
+Author: NeonPress Team
+Author URI: https://example.com
+Description: Futuristic, high-tech magazine/blog theme with BuddyPress/BuddyBoss support.
+Version: 0.1.0
+Requires at least: 6.4
+Tested up to: 6.6
+Requires PHP: 8.0
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: neonpress
+Tags: blog, magazine, buddypress, responsive, accessibility-ready
+*/
+
+/*
+  Note: Core styles live in assets/css/neon.css. This file is kept minimal
+  to satisfy WordPress theme requirements. You can add overrides here if needed.
+*/
+
+/* Root CSS variables for quick theming */
+:root {
+  --np-bg: #070814;
+  --np-bg-soft: #0e1024;
+  --np-text: #e5e7eb;
+  --np-text-dim: #9aa0b3;
+  --np-primary: #7c3aed; /* neon violet */
+  --np-secondary: #22d3ee; /* neon cyan */
+  --np-accent: #00ffb7; /* neon mint */
+  --np-danger: #ff4d6d;
+  --np-radius: 14px;
+  --np-shadow: 0 10px 30px rgba(124, 58, 237, 0.35);
+}
+
+html,
+body {
+  background: radial-gradient(1200px 800px at 80% -20%, rgba(124, 58, 237, 0.18), transparent),
+    radial-gradient(1000px 700px at -10% 110%, rgba(34, 211, 238, 0.2), transparent),
+    var(--np-bg);
+  color: var(--np-text);
+}
+
